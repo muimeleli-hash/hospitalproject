@@ -1,0 +1,109 @@
+﻿patient_id,first_name,surname,national_id,date_of_birth,disease,severity,admission_status,ward,admission_date,discharge_date
+PAT0084,Benjamin,Maxwell,5.60423E+13,4/22/56,COVID-19 (severe),high,Admitted,ICU,1/29/26,2/6/26
+PAT0080,James,Flores,9.90321E+13,3/21/99,Mild Gastroenteritis,low,Not Admitted,N/A,1/5/26,
+PAT0045,Jeremy,Holmes,6.40523E+13,5/23/64,Migraine,low,Not Admitted,N/A,1/7/26,
+PAT0078,Raymond,Freeman,2.40826E+13,8/26/24,Common Cold,low,Admitted,Outpatients,7/3/26,7/4/26
+PAT0020,Paul,Barnett,3.21003E+13,10/3/32,Hypertension (uncontrolled),medium,Admitted,General Ward,4/13/26,4/15/26
+PAT0022,David,Wright,6.71003E+13,10/3/67,Myocardial Infarction,high,Admitted,Cardiac Ward,7/12/26,7/14/26
+PAT0011,Shawn,Evans,6.01306E+12,1/30/06,COVID-19 (severe),high,Admitted,Cardiac Ward,6/4/26,6/5/26
+PAT0051,Christopher,Guerrero,1.70117E+13,1/16/17,Mild Gastroenteritis,low,Not Admitted,N/A,6/22/26,
+PAT0039,Andrew,Tapia,8.0102E+13,10/19/80,Sprained Ankle,low,Not Admitted,N/A,2/2/26,
+PAT0013,Jessica,Roberts,2.30926E+13,9/25/23,COVID-19 (severe),high,Admitted,Emergency Ward,1/27/26,2/7/26
+PAT0095,John,Smith,40498261085,4/4/00,Stroke,high,Admitted,CARDIAC WARD,5/2/26,5/16/26
+PAT0054,Richard,Arroyo,9.90621E+13,6/21/99,Myocardial Infarction,high,Admitted,Cardiac Ward,2/7/26,2/14/26
+PAT0034,Craig,Cox,3.30114E+13,1/13/33,Migraine,low,Not Admitted,N/A,7/13/26,
+PAT0081,Angela,Alexander,3.20502E+13,5/1/32,Asthma Exacerbation,medium,Not Admitted,N/A,3/15/26,
+PAT0084,Benjamin,Maxwell,5.60423E+13,4/22/56,COVID-19 (severe),high,Admitted,ICU,1/29/26,2/6/26
+PAT0093,Larry,Torres,2.10076E+12,10/7/02,Pneumonia,high,Admitted,Cardiac Ward,3/6/26,3/20/26
+PAT0070,Cheyenne,Wagner,7.9041E+13,4/9/79,Seasonal Flu,low,Not Admitted,N/A,6/3/26,
+PAT0062,Michael,Ellis,8.60112E+13,1/12/86,Sprained Ankle,low,Admitted,Outpatients,7/19/26,7/20/26
+PAT0004,Roger,Serrano,4.20517E+13,5/17/42,Myocardial Infarction,high,Admitted,ICU,2/19/26,2/23/26
+PAT0014,Robert,Sherman,4.50119E+13,1/19/45,Severe Sepsis,high,Admitted,Cardiac Ward,4/19/26,5/1/26
+PAT0024,Lori,Shields,5.70124E+13,1/23/57,Seasonal Flu,low,Not Admitted,N/A,4/2/26,
+PAT0075,Charles,Caldwell,5.02017E+12,2/1/05,Sprained Ankle,low,Not Admitted,N/A,7/18/26,
+PAT0033,Matthew,Williams,3.00821E+13,8/21/30,Kidney Stones,medium,Admitted,Observation,2/3/26,2/7/26
+PAT0057,Michael,Dunn,4.30123E+13,1/22/43,Asthma Exacerbation,medium,Not Admitted,N/A,1/4/26,
+PAT0063,Robert,Hardin,7.80409E+13,4/9/78,Type 2 Diabetes (unstable),medium,Not Admitted,N/A,4/28/26,
+PAT0079,Evan,Reynolds,7.90807E+13,8/6/79,Asthma Exacerbation,medium,Admitted,General Ward,3/16/26,3/20/26
+PAT0099,Matthew,Collier,9.71003E+13,10/2/97,COVID-19 (severe),high,Admitted,ICU,5/21/26,5/30/26
+PAT0021,Gary,Wilson,3.6032E+13,3/19/36,Pneumonia,high,Admitted,ICU,6/19/26,7/1/26
+PAT0060,Johnathan,Carter,5.30619E+13,6/19/53,Stroke,high,Admitted,ICU,5/10/26,5/15/26
+PAT0037,Steven,Webb,3.81011E+13,10/10/38,Myocardial Infarction,high,Admitted,Emergency Ward,1/23/26,1/25/26
+PAT0019,Deborah,Kaiser,8.09118E+12,9/11/08,Mild Gastroenteritis,low,Not Admitted,N/A,3/4/26,
+PAT0042,Gary,Ingram,8.10319E+13,3/18/81,Seasonal Flu,low,Not Admitted,N/A,6/22/26,
+PAT0059,Ryan,Wiggins,9.02052E+12,2/5/09,Kidney Stones,medium,Admitted,Observation,2/16/26,2/19/26
+PAT0091,Joseph,Anderson,8.00903E+13,9/2/80,Common Cold,low,Not Admitted,N/A,2/22/26,
+PAT0066,Jessica,Hawkins,6.10801E+13,8/1/61,Severe Sepsis,high,Admitted,ICU,4/25/26,5/6/26
+PAT0006,Theresa,Williams,1.20302E+13,3/2/12,Hypertension (uncontrolled),medium,Admitted,General Ward,3/6/26,3/9/26
+PAT0061,Jordan,Barnes,4.30125E+13,1/25/43,Asthma Exacerbation,medium,Admitted,General Ward,7/21/26,7/25/26
+PAT0062,Michael,Ellis,8.60112E+13,1/12/86,Sprained Ankle,low,Admitted,OUTPATIENTS,7/19/26,7/20/26
+PAT0076,Eric,Moran,9.30505E+13,5/4/93,Fractured Limb,medium,Not Admitted,N/A,2/1/26,
+PAT0095,John,Smith,40498261085,4/4/00,Stroke,high,Admitted,Cardiac Ward,5/2/26,5/16/26
+PAT0010,Erin,Patterson,6.00617E+13,6/16/60,Mild Gastroenteritis,low,Not Admitted,N/A,5/10/26,
+PAT0015,Benjamin,Barnett,3.04018E+12,4/1/03,Acute Appendicitis,high,Admitted,ICU,5/7/26,5/17/26
+PAT0007,Drew,Wilson,5.91203E+13,12/3/59,Seasonal Flu,low,Not Admitted,N/A,6/30/26,
+PAT0016,Nancy,Edwards,9.60901E+13,9/1/96,Fractured Limb,medium,Admitted,General Ward,5/12/26,5/16/26
+PAT0029,Zachary,Williamson,9.41108E+13,11/8/94,Common Cold,low,Not Admitted,N/A,1/12/26,
+PAT0030,Rachel,Deleon,1.30911E+13,9/10/13,Acute Appendicitis,high,Admitted,ICU,6/26/26,7/2/26
+PAT0092,Daniel,Martin,3.50528E+13,5/27/35,Stroke,high,Admitted,Cardiac Ward,2/14/26,2/21/26
+PAT0090,Shawn,Morgan,8.30226E+13,2/26/83,Acute Appendicitis,high,Admitted,ICU,7/24/26,8/1/26
+PAT0005,Courtney,Meza,8.50609E+13,6/9/85,Stroke,high,Admitted,ICU,3/29/26,4/7/26
+PAT0001,Mario,Hernandez,9.20615E+13,6/14/92,Mild Gastroenteritis,low,Not Admitted,N/A,1/17/26,
+PAT0069,Anna,Wolf,1.7042E+13,4/20/17,Hypertension (uncontrolled),medium,Admitted,Observation,4/8/26,4/13/26
+PAT0038,Matthew,Baker,9.05101E+12,5/10/09,Sprained Ankle,low,Not Admitted,N/A,2/5/26,
+PAT0094,Vincent,Thompson,6.30732E+13,7/31/63,Fractured Limb,medium,Admitted,General Ward,1/5/26,1/9/26
+PAT0067,Angela,Mueller,4.00911E+13,9/10/40,Fractured Limb,medium,Admitted,General Ward,5/4/26,5/7/26
+PAT0083,Kristina,Bonilla,4.00727E+13,7/26/40,Sprained Ankle,low,Not Admitted,N/A,2/28/26,
+PAT0046,Anthony,Ramirez,5.50329E+13,3/28/55,Seasonal Flu,low,Not Admitted,N/A,6/3/26,
+PAT0097,Lori,Reynolds,7.70823E+13,8/22/77,Acute Appendicitis,high,Admitted,Cardiac Ward,7/4/26,7/5/26
+PAT0089,Christopher,Chase,3.6121E+13,12/10/36,Kidney Stones,medium,Not Admitted,N/A,7/10/26,
+PAT0009,Amy,Brown,3.60412E+13,4/11/36,Asthma Exacerbation,medium,Admitted,Observation,2/15/26,2/20/26
+PAT0002,Amanda,Diaz,3.60215E+13,2/15/36,Type 2 Diabetes (unstable),medium,Admitted,Observation,4/23/26,4/27/26
+PAT0077,Nicole,Ponce,5.10623E+13,6/23/51,Sprained Ankle,low,Not Admitted,N/A,7/30/26,
+PAT0086,Edward,Calhoun,8.41028E+13,10/27/84,Migraine,low,Not Admitted,N/A,6/4/26,
+PAT0052,Karen,Woods,4.7073E+13,7/29/47,Sprained Ankle,low,Not Admitted,N/A,6/24/26,
+PAT0040,Amy,Johnson,8.01013E+13,10/13/80,Sprained Ankle,low,Not Admitted,N/A,8/5/26,
+PAT0056,Dustin,Serrano,2.3093E+13,9/29/23,Pneumonia,high,Admitted,Emergency Ward,5/26/26,6/5/26
+PAT0031,Philip,Ross,4.00613E+13,6/13/40,Type 2 Diabetes (unstable),medium,Not Admitted,N/A,5/21/26,
+PAT0052,Karen,Woods,4.7073E+13,7/29/47,Sprained Ankle,low,Not Admitted,N/A,6/24/26,
+PAT0087,Christopher,Brown,9.5123E+13,12/30/95,Common Cold,low,Not Admitted,N/A,4/4/26,
+PAT0033,Matthew,Williams,3.00821E+13,8/21/30,Kidney Stones,medium,Admitted,Observation,2/3/26,2/7/26
+PAT0082,Claire,Hunt,3.6092E+13,9/20/36,Myocardial Infarction,high,Admitted,ICU,8/6/26,8/14/26
+PAT0096,Jaime,Wells,1.90529E+13,5/29/19,Fractured Limb,medium,Admitted,General Ward,1/24/26,1/26/26
+PAT0028,Mike,Knight,2.10227E+13,2/27/21,COVID-19 (severe),high,Admitted,Emergency Ward,6/2/26,6/5/26
+PAT0085,Robert,Pruitt,8.06016E+12,6/1/08,Fractured Limb,medium,Not Admitted,N/A,2/27/26,
+PAT0065,Adam,Lloyd,4.61227E+13,12/27/46,Kidney Stones,medium,Admitted,General Ward,4/15/26,4/20/26
+PAT0017,Bethany,Bryant,1.00532E+13,5/31/10,Severe Sepsis,high,Admitted,Cardiac Ward,7/28/26,8/6/26
+PAT0047,Sue,West,1.9082E+13,8/19/19,Severe Sepsis,high,Admitted,Emergency Ward,8/7/26,8/8/26
+PAT0074,David,Ramos,3.70705E+13,7/4/37,Seasonal Flu,low,Not Admitted,N/A,2/23/26,
+PAT0036,Michael,Martinez,1.10408E+13,4/7/11,Type 2 Diabetes (unstable),medium,Admitted,General Ward,8/8/26,8/12/26
+PAT0064,Alexandra,Smith,7.20605E+13,6/4/72,Severe Sepsis,high,Admitted,Emergency Ward,2/10/26,2/21/26
+PAT0008,Henry,Perkins,9.10425E+13,4/24/91,Severe Sepsis,high,Admitted,Emergency Ward,3/24/26,4/1/26
+PAT0039,Andrew,Tapia,8.0102E+13,10/19/80,Sprained Ankle,low,Not Admitted,N/A,2/2/26,
+PAT0035,Christina,Hernandez,5.40731E+13,7/31/54,Common Cold,low,Not Admitted,N/A,3/18/26,
+PAT0049,James,Harris,8.91126E+13,11/25/89,Kidney Stones,medium,Not Admitted,N/A,7/18/26,
+PAT0027,Brianna,Baker,3.10102E+13,1/2/31,COVID-19 (severe),high,Admitted,Cardiac Ward,4/3/26,4/5/26
+PAT0068,John,Hill,3.12241E+12,12/24/03,Seasonal Flu,low,Not Admitted,N/A,4/23/26,
+PAT0088,Charles,Mays,9.0112E+13,11/20/90,Myocardial Infarction,high,Admitted,ICU,6/27/26,7/1/26
+PAT0050,Mary,Mendoza,9.20824E+13,8/24/92,Migraine,low,Not Admitted,N/A,6/26/26,
+PAT0053,Marvin,Owen,2.21203E+13,12/3/22,Myocardial Infarction,high,Admitted,Cardiac Ward,3/29/26,4/1/26
+PAT0003,Benjamin,Hamilton,3.70401E+13,4/1/37,Stroke,high,Admitted,ICU,1/21/26,2/4/26
+PAT0026,Gregory,Hall,5.21013E+13,10/12/52,Acute Appendicitis,high,Admitted,Cardiac Ward,4/18/26,4/20/26
+PAT0073,Anita,Harding,1.00602E+13,6/1/10,Type 2 Diabetes (unstable),medium,Admitted,General Ward,1/31/26,2/1/26
+PAT0034,Craig,Cox,3.30114E+13,1/13/33,Migraine,low,Not Admitted,N/A,7/13/26,
+PAT0048,Stephanie,Diaz,5.10723E+13,7/23/51,Type 2 Diabetes (unstable),medium,Admitted,Observation,2/20/26,2/25/26
+PAT0031,Philip,Ross,4.00613E+13,6/13/40,Type 2 Diabetes (unstable),medium,Not Admitted,N/A,5/21/26,
+PAT0041,Michelle,Horton,5.50603E+13,6/3/55,Type 2 Diabetes (unstable),medium,Admitted,General Ward,3/23/26,3/28/26
+PAT0100,Richard,Bailey,3.51013E+13,10/13/35,Pneumonia,high,Admitted,Cardiac Ward,1/29/26,2/3/26
+PAT0072,Holly,Mcdowell,2.00215E+13,2/14/20,Type 2 Diabetes (unstable),medium,Admitted,General Ward,2/27/26,3/2/26
+PAT0044,Melissa,Shaffer,8.05104E+12,5/10/08,Common Cold,low,Not Admitted,N/A,6/13/26,
+PAT0023,Christopher,Cole,8.21025E+13,10/24/82,Mild Gastroenteritis,low,Not Admitted,N/A,7/15/26,
+PAT0012,John,Andrews,8.00704E+13,7/4/80,Acute Appendicitis,high,Admitted,Emergency Ward,7/13/26,7/21/26
+PAT0032,Bryan,Jones,5.00613E+13,6/12/50,COVID-19 (severe),high,Admitted,Cardiac Ward,2/5/26,2/17/26
+PAT0025,Michael,Henson,2.10807E+13,8/7/21,Common Cold,low,Admitted,Outpatients,2/3/26,2/8/26
+PAT0071,Shaun,Ferguson,7.60111E+13,1/11/76,Kidney Stones,medium,Admitted,Observation,7/28/26,8/2/26
+PAT0018,Thomas,Beck,3.60519E+13,5/18/36,Kidney Stones,medium,Not Admitted,N/A,6/5/26,
+PAT0055,David,Hernandez,1.60729E+13,7/29/16,Acute Appendicitis,high,Admitted,ICU,6/28/26,7/4/26
+PAT0058,Tara,Santos,8.00821E+13,8/21/80,Seasonal Flu,low,Not Admitted,N/A,7/26/26,
+PAT0098,Phillip,Hunter,9.51214E+13,12/13/95,Seasonal Flu,low,Not Admitted,N/A,8/6/26,
+PAT0043,Mark,Walker,7.09169E+12,9/16/07,Sprained Ankle,low,Not Admitted,N/A,8/6/26,

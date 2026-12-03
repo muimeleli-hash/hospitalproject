@@ -1,0 +1,13 @@
+ SELECT TOP (1000) 
+     [patient_id]
+    ,[first_name]
+    ,[surname]
+    ,[national_id]
+    ,[date_of_birth]
+    ,[disease]
+    ,[severity]
+    ,[admission_status]
+    ,[ward]
+    ,[admission_date]
+    ,[discharge_date]
+FROM [stg_hospital].[dbo].[hospital_admissions_raw]
